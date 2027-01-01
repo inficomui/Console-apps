@@ -151,23 +151,13 @@ Do not list features that are not included in that build.
 Prepare the following assets. Check the current Play Console asset
 specifications before upload.
 
----
-  Asset                               Common requirement / guidance
-
----
-  App icon                            512 × 512 px, PNG, 32-bit, no alpha
-
-  Feature graphic                     1024 × 500 px
-
-  Phone screenshots                   At least 2 for a typical app
-listing; use supported device
-dimensions and formats
-
-  Tablet screenshots                  Provide if the app supports and
-targets tablet experiences
-
-## Promo video                         Optional; use a public YouTube URL
-if applicable
+| Asset | Common dimensions / guidance | Aspect ratio |
+|---|---|---|
+| App icon | 512 × 512 px, PNG, 32-bit, no alpha | 1:1 |
+| Feature graphic | 1024 × 500 px | 2.048:1 (about 2.05:1) |
+| Phone screenshots | At least 2 for a typical app listing; use supported device dimensions and formats | Match the device orientation; keep the long side no more than 2× the short side (up to 2:1 landscape or 1:2 portrait). 9:16 portrait and 16:9 landscape are common. |
+| Tablet screenshots | Provide if the app supports and targets tablet experiences | Match the supported tablet orientation; keep the long side no more than 2× the short side. |
+| Promo video | Optional; use a public YouTube URL if applicable | 16:9 landscape is a common choice; follow YouTube requirements. |
 Screenshot guidance: 1. Capture the real app, not a fictional UI. 2.
 Show the actual released experience. 3. Do not add fake ratings, awards,
 or Play Store badges. 4. Do not imply unavailable services. 5. Keep text
